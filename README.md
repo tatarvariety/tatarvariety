@@ -100,8 +100,3 @@ Bachelor of Science Major Information Technology (GPA 3.42)
 </details>
 
 ---
-<div align="center">
-
-[![](https://komarev.com/ghpvc/?username=tatarvariety&icon=0&color=0)](https://visitcount.itsvg.in)
-
-</div>
