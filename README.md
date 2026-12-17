@@ -1,24 +1,9 @@
-<div align="center">
+# TEERAWAT KAEWPINIJ
 
-<table>
-  <tr>
-    <td width="160" align="center" valign="middle">
-      <img src="https://github.com/tatarvariety/tatarvariety/blob/main/img-tar-latest?raw=true" width="145" alt="Teerawat Kaewpinij" />
-    </td>
-    <td valign="middle" align="left">
-      <h2>TEERAWAT KAEWPINIJ</h2>
-      <a href="https://git.io/typing-svg">
-        <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1100&color=38BDF8&vCenter=true&width=440&lines=You+can+call+me+Tar;I'm+30+years+old;I+love+watching+anime+%26+listening+to+podcasts;I+love+learning+about+finance+and+New+things" alt="Typing SVG" />
-      </a>
-      <p>
-        <strong>Bang Na, Bangkok</strong> · <code>083-090-3087</code> · <code>teerawat.kaewpinij@gmail.com</code><br/>
-        <a href="https://linkedin.com/in/teerawat-kpn">LinkedIn</a> · <em>DOB: 8 November 1996 · Nationality: Thai</em>
-      </p>
-    </td>
-  </tr>
-</table>
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1100&color=38BDF8&vCenter=true&width=440&lines=You+can+call+me+Tar;I'm+30+years+old;I+love+watching+anime+%26+listening+to+podcasts;I+love+learning+about+finance+and+New+things)](https://git.io/typing-svg)
 
-</div>
+**Bang Na, Bangkok** · `083-090-3087` · `teerawat.kaewpinij@gmail.com`  
+[LinkedIn](https://linkedin.com/in/teerawat-kpn) · *DOB: 8 November 1996 · Nationality: Thai*
 
 ### About Me
 
