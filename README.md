@@ -3,7 +3,7 @@
 <table>
   <tr>
     <td width="160" align="center" valign="middle">
-      <img src="https://github.com/tatarvariety/teerawat.tar/blob/main/S__613122071%20(1).jpg?raw=true" width="145" alt="Teerawat Kaewpinij" />
+      <img src="https://github.com/tatarvariety/tatarvariety/blob/main/S__613122071%20(1).jpg?raw=true" width="145" alt="Teerawat Kaewpinij" />
     </td>
     <td valign="middle" align="left">
       <h2>TEERAWAT KAEWPINIJ</h2>
