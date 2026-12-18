@@ -41,7 +41,7 @@ Information Technology graduate (B.Sc. in IT) with 9+ years of experience across
 <summary><h2>💼 WORK EXPERIENCE</h2></summary>
 
 ### Ten Digital | Sep 2026 - Present
-**(Freelance) IT E-Commerce Operations Specialist**
+**IT E-Commerce Operations Specialist**
 - Elicited operational and sales channel requirements across storefronts and OMS workflows, breaking down needs into clear tasks, system behaviors, and automated process flows.
 - Acted as a bridge between business operations, technical teams, and vendors to align on system behavior, flag blockers or scope impacts early, and validate data mappings.
 - Used AI tools operations (Claude Pro, Gemini API) to structure requirements, review data discrepancies, and draft clear operational, system, and process documentation.
